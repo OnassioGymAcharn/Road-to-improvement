@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Road to improvement</title>
+  <meta
+    name="description"
+    content="Road to improvement - σχολικό παιχνίδι γνώσεων με θεματικές για συμπερίληψη, περιβάλλον, βιώσιμη επιχειρηματικότητα και υγεία."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section id="auth-screen" class="screen active" aria-labelledby="auth-title">
+      <div class="intro-layout">
+        <article class="brand-card surface-card">
+          <div class="brand-media">
+            <img src="assets/title-banner.png" alt="Road to improvement" />
+          </div>
+          <div class="brand-copy">
+            <p class="eyebrow">School trivia project</p>
+            <h1 id="auth-title">Road to improvement</h1>
+            <p class="tagline">A guide for a better life...</p>
+            <p class="lead">
+              Παίξε ένα σχολικό trivia game με κοινωνικά διλήμματα, καθημερινές αποφάσεις και
+              θεματικές που σε βοηθούν να σκεφτείς μια καλύτερη ζωή για όλους.
+            </p>
+            <div class="quick-pills" aria-label="Βασικά στοιχεία παιχνιδιού">
+              <span class="pill">4 ενότητες</span>
+              <span class="pill">40 ερωτήσεις</span>
+              <span class="pill">Λογαριασμός χρήστη</span>
+              <span class="pill">Αποθήκευση σκορ</span>
+            </div>
+          </div>
+        </article>
+
+        <section class="auth-card surface-card" aria-labelledby="auth-box-title">
+          <div class="auth-header">
+            <p class="eyebrow">Σύνδεση</p>
+            <h2 id="auth-box-title">Μπες στο παιχνίδι</h2>
+            <p class="auth-note">
+              Τα στοιχεία αποθηκεύονται μόνο σε αυτόν τον browser, οπότε είναι ιδανικό για
+              σχολική παρουσίαση ή GitHub Pages.
+            </p>
+          </div>
+
+          <div class="auth-toggle" role="tablist" aria-label="Επιλογή τρόπου εισόδου">
+            <button id="show-login-button" class="toggle-button active" type="button" role="tab" aria-selected="true">
+              Σύνδεση
+            </button>
+            <button id="show-register-button" class="toggle-button" type="button" role="tab" aria-selected="false">
+              Δημιουργία λογαριασμού
+            </button>
+          </div>
+
+          <form id="login-form" class="auth-form active" autocomplete="on">
+            <label class="field-label" for="login-username">Όνομα χρήστη</label>
+            <input id="login-username" class="text-input" name="username" type="text" maxlength="24" required />
+
+            <label class="field-label" for="login-password">Κωδικός</label>
+            <input id="login-password" class="text-input" name="password" type="password" minlength="4" required />
+
+            <button class="primary-button" type="submit">Σύνδεση</button>
+          </form>
+
+          <form id="register-form" class="auth-form" autocomplete="on">
+            <label class="field-label" for="register-username">Όνομα χρήστη</label>
+            <input id="register-username" class="text-input" name="username" type="text" maxlength="24" required />
+
+            <label class="field-label" for="register-password">Κωδικός</label>
+            <input id="register-password" class="text-input" name="password" type="password" minlength="4" required />
+
+            <label class="field-label" for="register-confirm-password">Επιβεβαίωση κωδικού</label>
+            <input
+              id="register-confirm-password"
+              class="text-input"
+              name="confirmPassword"
+              type="password"
+              minlength="4"
+              required
+            />
+
+            <button class="primary-button" type="submit">Δημιουργία λογαριασμού</button>
+          </form>
+
+          <div id="auth-feedback" class="feedback-box hidden" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="home-screen" class="screen" aria-labelledby="home-title">
+      <header class="hero-panel surface-card">
+        <div class="hero-media">
+          <img src="assets/title-banner.png" alt="Road to improvement banner" />
+        </div>
+        <div class="hero-content">
+          <div class="hero-topline">
+            <div>
+              <p class="eyebrow">Digital trivia game</p>
+              <h1 id="home-title">Διάλεξε ενότητα</h1>
+            </div>
+            <div class="account-box">
+              <span id="current-user-label" class="user-pill"></span>
+              <button id="logout-button" class="secondary-button" type="button">Αποσύνδεση</button>
+            </div>
+          </div>
+
+          <p class="lead compact">
+            Ξεκίνα από την ενότητα που θέλεις. Κάθε σωστή απάντηση σε φέρνει πιο κοντά σε ένα
+            καλύτερο σκορ και το καλύτερό σου αποτέλεσμα αποθηκεύεται στον λογαριασμό σου.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <strong>4</strong>
+              <span>θεματικές</span>
+            </div>
+            <div class="stat-chip">
+              <strong>10</strong>
+              <span>ερωτήσεις ανά ενότητα</span>
+            </div>
+            <div class="stat-chip">
+              <strong>1</strong>
+              <span>στόχος: να σκεφτείς αλλιώς</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="category-section surface-card" aria-labelledby="category-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Question categories</p>
+            <h2 id="category-title">Οι ενότητες του παιχνιδιού</h2>
+          </div>
+          <p class="section-subtitle">Πάτησε σε μία κάρτα για να ξεκινήσεις.</p>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+    </section>
+
+    <section id="quiz-screen" class="screen" aria-live="polite">
+      <div class="quiz-layout">
+        <aside class="quiz-sidebar surface-card">
+          <button id="back-button" class="ghost-button" type="button">← Πίσω στις ενότητες</button>
+
+          <div class="category-preview">
+            <div class="preview-image-wrap">
+              <img id="category-image" src="" alt="" />
+            </div>
+            <div class="preview-copy">
+              <p class="eyebrow">Τρέχουσα ενότητα</p>
+              <h2 id="selected-category-name"></h2>
+              <p id="selected-category-description" class="preview-description"></p>
+            </div>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-row">
+              <span>Πρόοδος</span>
+              <strong id="progress-text">1 / 10</strong>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="sidebar-stats">
+            <div class="sidebar-stat">
+              <span>Σκορ</span>
+              <strong id="score-text">0 / 10</strong>
+            </div>
+            <div class="sidebar-stat">
+              <span>Καλύτερο σκορ</span>
+              <strong id="best-score-text">-</strong>
+            </div>
+          </div>
+        </aside>
+
+        <section class="quiz-card surface-card">
+          <p id="question-kicker" class="question-kicker">Σενάριο</p>
+          <p id="scenario-text" class="scenario-text"></p>
+          <h2 id="question-text" class="question-text"></h2>
+          <div id="answers-container" class="answers-container"></div>
+          <div id="feedback-box" class="feedback-box hidden" aria-live="polite"></div>
+          <div class="action-row">
+            <button id="next-button" class="primary-button hidden" type="button">Επόμενη ερώτηση</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="result-screen" class="screen" aria-live="polite">
+      <article class="result-card surface-card">
+        <div class="result-media-wrap">
+          <img id="result-image" src="" alt="" />
+        </div>
+        <div class="result-content">
+          <p class="eyebrow">Ολοκλήρωσες την ενότητα</p>
+          <h2 id="result-title">Μπράβο!</h2>
+          <p id="result-summary" class="result-summary"></p>
+          <div id="result-badges" class="result-badges"></div>
+          <div class="result-actions">
+            <button id="retry-button" class="primary-button" type="button">Ξαναπαίξε την ίδια ενότητα</button>
+            <button id="choose-other-button" class="secondary-button" type="button">Διάλεξε άλλη ενότητα</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="84" y1="54" x2="1103" y2="689" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF8E9"/>
+      <stop offset="1" stop-color="#5CC996"/>
+    </linearGradient>
+    <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2DAA74"/>
+      <stop offset="1" stop-color="#157B68"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" rx="48" fill="url(#bg)"/>
+  <circle cx="958" cy="140" r="96" fill="white" opacity="0.22"/>
+  <circle cx="1024" cy="620" r="88" fill="#F7FFF7" opacity="0.28"/>
+  <rect x="96" y="92" width="416" height="72" rx="36" fill="white" opacity="0.58"/>
+  <path d="M158 580C282 467 390 426 498 404C646 373 778 423 934 558" stroke="#0E7B62" stroke-width="28" stroke-linecap="round" opacity="0.26"/>
+  <circle cx="424" cy="404" r="184" fill="url(#globe)"/>
+  <path d="M370 298C340 330 324 366 322 401C352 405 383 420 412 448C432 422 447 384 457 334C425 334 395 321 370 298Z" fill="#C5F6D8"/>
+  <path d="M476 292C500 326 540 349 582 358C571 404 552 438 526 467C498 448 463 439 427 441C445 396 458 343 476 292Z" fill="#C5F6D8"/>
+  <path d="M329 445C376 450 418 471 449 508C429 545 401 573 364 589C332 562 311 527 302 484C313 470 322 457 329 445Z" fill="#9AE6B4"/>
+  <path d="M504 473C553 492 595 528 619 571C577 597 526 612 470 611C456 579 451 544 456 508C474 497 490 486 504 473Z" fill="#9AE6B4"/>
+  <path d="M716 494C760 402 844 341 944 327" stroke="#EFFFF8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M932 260L953 326L885 311" fill="#EFFFF8"/>
+  <path d="M932 515C870 585 783 625 695 630" stroke="#EFFFF8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M707 696L688 630L755 643" fill="#EFFFF8"/>
+  <rect x="710" y="430" width="316" height="168" rx="38" fill="white" opacity="0.78"/>
+  <path d="M786 537C803 499 825 470 852 452C889 479 910 512 916 551C882 562 848 561 816 548" fill="#65D39B"/>
+  <path d="M854 563C854 519 861 482 878 452C918 470 947 496 964 530C938 560 903 579 854 563Z" fill="#1F8D69"/>
+  <path d="M791 545C819 520 854 510 896 514" stroke="#11765D" stroke-width="12" stroke-linecap="round"/>
+</svg>
